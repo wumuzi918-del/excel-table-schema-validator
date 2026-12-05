@@ -1,0 +1,7 @@
+site_name: Excel Table Schema Validator (2026)
+site_description: Open RFC 4180, locale-aware decimal, and multi-page header deduplication specification for OCR-extracted spreadsheets.
+site_url: https://excel-table-schema-validator.readthedocs.io/
+theme:
+  name: material
+nav:
+  - Engineering Guide & Specification: index.md
